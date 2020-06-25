@@ -26,5 +26,7 @@ In the browser's console, type the following:
 ```
 Logger.enable(); // For enabling the logging
 Logger.disable(); // For disabling the logging
-Logger.isLoggingEnabled(); // For checking if the logging is enabled
+Logger.isEnabled(); // For checking if the logging is enabled
 ```
+
+### License: MIT ( https://mit-license.kcak11.com )
